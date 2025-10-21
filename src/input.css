@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+
+@font-face {
+    font-family: "Barlow Semi Condesed";
+    src: url("./Barlow_Semi_Condensed/BarlowSemiCondensed-Medium.woff2");
+    font-style: normal;
+    font-display: swap;
+    font-weight: 400;
+}
+
+
+@font-face {
+    font-family: "Barlow Semi Condesed";
+    src: url("./Barlow_Semi_Condensed/BarlowSemiCondensed-SemiBold.woff2");
+    font-style: normal;
+    font-display: swap;
+    font-weight: 600;
+}
+
+@theme {
+
+    /* Colors */
+
+    --color-Black: #000;
+    --color-Dark-Blue: #19202d;
+    --color-White : #fff;
+
+    --color-Grey-500 : #48556a;
+    --color-Grey-400 : #676d7e;
+    --color-Grey-200 : #cfcfcf;
+    --color-Grey-100 : #e7eaee;
+
+    --color-Purple-500 : rgb(115,63,200);
+    --color-Purple-300 : #a775f1;
+    --color-Purple-50  : #ede4ff;
+
+    /* Typography */
+
+    --font-Barlow-Semi-Condesed : 'Barlow Semi Condesed',sans-serif;
+}
